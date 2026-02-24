@@ -29,10 +29,10 @@ public class AvailabilityController {
 
 
         if(from == null || to == null) {
-            return ResponseEntity.badRequest().body("parameters 'from' and 'to' are required in YYYY-MM-DD format ");
+           throw new IllegalArgumentException("parameters 'from' and 'to' are required in YYYY-MM-DD format");
         }
         if(!to.isAfter(from)) {
-            return ResponseEntity.badRequest().body("the 'to' date must be strictly after the 'from' date");
+            throw new IllegalArgumentException("the 'to' date must be strictly after the 'from' date");
         }
 
         List<AvailabilityResponse> result = availabilityService.getAvailability(from, to);
