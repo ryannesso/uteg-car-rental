@@ -8,7 +8,7 @@ The easiest way to run the entire system is using Docker Compose.
 
 1.  **Clone the repository**:
     ```bash
-    git clone <your-repo-link>
+    git clone <https://github.com/ryannesso/uteg-car-rental>
     cd uteg-task
     ```
 
