@@ -4,16 +4,14 @@ import org.example.utegtask.dto.AvailabilityResponse;
 import org.example.utegtask.service.AvailabilityService;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RequestParam;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import java.time.LocalDate;
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/v1/availability")
+@CrossOrigin(origins = "http://localhost:3000")
 public class AvailabilityController {
 
     private final AvailabilityService availabilityService;
